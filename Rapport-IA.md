@@ -1,6 +1,6 @@
 # Rapport sur l’utilisation des outils d'IA
 
-L'utilisation des outils d'IA a été un soutien crucial tout au long du développement du programme, notamment dans la génération de code, la structuration des fonctionnalités et la résolution de problèmes techniques. Voici les outils utilisés, ainsi que l'expérience que j'ai eue avec chacun :
+L'utilisation des outils d'IA a été un soutien crucial tout au long du développement du programme, notamment dans la génération de code, la structuration des fonctionnalités, la résolution de problèmes techniques et pour la génération des CSV qui m'ont permis de faire mes tests.
 
 ## ChatGPT :
 
